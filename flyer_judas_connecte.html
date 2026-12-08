@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Flyer – Judas caméra connecté</title>
+<style>
+  @page { size: 148mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: #14213d; background: #e9edf2; }
+  .page {
+    width: 148mm; height: 210mm; margin: 0 auto; background: #fff;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    background: #14213d; color: #fff; padding: 7.5mm 8mm 6mm;
+  }
+  header .kicker { font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; color: #fca311; font-weight: 700; }
+  header h1 { font-size: 21pt; line-height: 1.12; margin-top: 2.5mm; font-weight: 800; }
+  header p { font-size: 10pt; margin-top: 3mm; color: #dfe5ee; line-height: 1.4; }
+  .perks { display: flex; gap: 2mm; padding: 4mm 8mm; background: #f4f6f9; font-size: 8pt; font-weight: 600; }
+  .perks span { flex: 1; text-align: center; padding: 2mm 1mm; background: #fff; border-radius: 2mm; border: 1px solid #dde3ea; }
+  .offers { display: flex; flex-direction: column; gap: 3mm; padding: 5mm 8mm 0; flex: 1; }
+  .offer {
+    border: 1.2px solid #d6dde6; border-radius: 3mm; padding: 3.5mm 4mm;
+    display: grid; grid-template-columns: 1fr auto; column-gap: 4mm; align-items: start; position: relative;
+  }
+  .offer h2 { font-size: 12.5pt; font-weight: 800; }
+  .offer .sub { font-size: 8pt; color: #5b6b80; margin-top: .5mm; }
+  .offer ul { list-style: none; margin-top: 2mm; font-size: 8.6pt; line-height: 1.45; grid-column: 1 / 2; }
+  .offer li::before { content: "✓  "; color: #2a9d8f; font-weight: 800; }
+  .price { grid-column: 2; grid-row: 1 / span 3; text-align: right; font-size: 21pt; font-weight: 800; white-space: nowrap; }
+  .price small { display: block; font-size: 7pt; font-weight: 600; color: #5b6b80; }
+  .offer.best { border: 2px solid #fca311; background: #fffaf0; }
+  .badge {
+    position: absolute; top: -2.6mm; left: 4mm; background: #fca311; color: #14213d;
+    font-size: 7pt; font-weight: 800; padding: .8mm 2.5mm; border-radius: 5mm; letter-spacing: .05em; text-transform: uppercase;
+  }
+  .offer.senior { background: #f1f7f6; border-color: #9fcfc8; }
+  .note { font-size: 7.2pt; color: #5b6b80; padding: 3mm 8mm 0; line-height: 1.4; }
+  footer {
+    margin-top: 3mm; background: #fca311; color: #14213d; padding: 5mm 8mm;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  footer .cta { font-size: 11pt; font-weight: 800; line-height: 1.25; }
+  footer .cta small { display: block; font-size: 8pt; font-weight: 600; }
+  footer .contact { text-align: right; font-size: 10pt; font-weight: 800; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="kicker">[Nom de ton entreprise] · Installation à domicile</div>
+    <h1>Voyez qui sonne à votre porte, même depuis votre téléphone.</h1>
+    <p>On remplace votre judas par une petite caméra connectée avec écran. Posée, réglée et expliquée en moins d'une heure.</p>
+  </header>
+
+  <div class="perks">
+    <span>Portes standard et blindées</span>
+    <span>Vision de nuit</span>
+    <span>Alerte sur le téléphone</span>
+    <span>Sans abonnement</span>
+  </div>
+
+  <div class="offers">
+    <div class="offer">
+      <h2>Essentiel</h2>
+      <div class="price">199 €<small>tout compris</small></div>
+      <div class="sub">Pour voir qui est là, à la porte ou à distance</div>
+      <ul>
+        <li>Judas caméra Full HD avec écran à la porte</li>
+        <li>Pose et réglages</li>
+        <li>Application installée sur votre téléphone</li>
+      </ul>
+    </div>
+
+    <div class="offer best">
+      <span class="badge">La plus choisie</span>
+      <h2>Confort</h2>
+      <div class="price">259 €<small>tout compris</small></div>
+      <div class="sub">Tout l'Essentiel, et en plus :</div>
+      <ul>
+        <li>Enregistrement des passages (carte mémoire incluse)</li>
+        <li>Application sur les téléphones de toute la famille</li>
+        <li>Garantie pose 2 ans + aide par WhatsApp pendant 1 an</li>
+      </ul>
+    </div>
+
+    <div class="offer senior">
+      <h2>Sérénité Senior</h2>
+      <div class="price">469 €<small>tout compris</small></div>
+      <div class="sub">Tout le Confort, et en plus :</div>
+      <ul>
+        <li>Grand écran 10" au salon : voir qui sonne sans se lever</li>
+        <li>Vos enfants sont prévenus quand quelqu'un sonne</li>
+        <li>Visite de contrôle et nouvelle explication après 1 mois</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="note">Prix fixes, déplacement inclus dans [ta zone]. Professionnels (syndics, bailleurs, résidences, locations) : tarif dégressif sur devis.</p>
+
+  <footer>
+    <div class="cta">Devis gratuit<small>Réponse sous 24 h</small></div>
+    <div class="contact">[06 XX XX XX XX]<br>[ton e-mail]</div>
+  </footer>
+</div>
+</body>
+</html>
